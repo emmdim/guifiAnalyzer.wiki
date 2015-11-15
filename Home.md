@@ -10,7 +10,7 @@ This information can be either:
 
 # Subprojects
 
-**guifiAnalyzer** is currently consisted from 4 different subprojects. 
+**guifiAnalyzer** is currently consisted from 4 different subprojects as well as a [db](db) backend, which connects the project to MongoDB. 
 
 * [guifiwrapper](guifiwrapper) can be considered the main backend, but can be also used to get information. _guifiwrapper_ is a tool to grab CNML information about a guifi.net zone and its subzones. The CNML calls on the guifi.net web server are based on [libcnml](https://github.com/PabloCastellano/libcnml/). The rest of the subprojects use _guifiwrapper_ to grab whatever infrastructural information is needed.
 
