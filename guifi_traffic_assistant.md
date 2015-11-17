@@ -7,9 +7,9 @@ There are three collections in this database.
 Example:
 
     { 
-    "_id" : "35546", 
-    "link" : "39894", 
-    "graphServer" : "14999" 
+    "_id" : "48442", 
+    "graphServer" : "9969", 
+    "links" : { "54511" : "0" } 
     }
 
 ### links
