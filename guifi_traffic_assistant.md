@@ -16,14 +16,18 @@ Example:
 Example: 
 
     {
-    "_id" : "80585",
-	"nodeA" : "10309",
-	"nodeB" : "54577",
+	"_id" : "73394",
+	"nodeA" : "68758",
+	"type" : "ap/client",
+	"nodeB" : "2231",
+	"radioModeB" : "ap",
+	"radioModeA" : "client",
 	"graphServerB" : "6833",
 	"graphServerA" : "6833",
-	"deviceA" : "71680",
-	"deviceB" : "48563"
+	"deviceA" : "65247",
+	"deviceB" : "4083"
     }
+
 
 ### graphServers
 Example:
