@@ -20,8 +20,8 @@ This information can be either:
 
 * [traffic](traffic) is a tool that extract traffic information for the nodes of a guifi.net zone, asking the responsible graph servers. 
 
-#TODO
+# TODO
 
-*Streamline usage: create directories, install packages
-*?Show live statistics? (Check Dash Framework)
+* Streamline usage: create directories, install packages
+* ?Show live statistics? (Check Dash Framework)
 
