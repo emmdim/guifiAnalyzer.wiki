@@ -22,7 +22,7 @@ This information can be either:
 
 # TODO
 
-* Streamline installation (maybe Docker?): create directories, install system packages (python-dev|python-devel;lxml:libxml2, libxslt; matplotlib: libpng-dev,libfreetype6-dev,pkg-config; mongo-db), virtualenv, install python packages
+* Streamline installation (maybe Docker?): create directories, install system packages (python-dev|python-devel;lxml:libxml2, libxslt; matplotlib: libpng-dev,libfreetype6-dev,pkg-config; mongo-db), virtualenv, install python packages, connect to guifi.net network
 * Streamline usage
 * ?Show live statistics? (Check Dash Framework)
 
